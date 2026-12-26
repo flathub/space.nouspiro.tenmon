@@ -147,7 +147,6 @@
                 {
                     "type": "git",
                     "url": "https://gitea.nouspiro.space/nou/tenmon.git",
-                    "tag": "",
                     "commit": "23f0c79edcbcc09bce7f96db50af67e626da78e2",
                     "x-checker-data": {
                         "type": "git",
