@@ -147,8 +147,8 @@
                 {
                     "type": "git",
                     "url": "https://gitea.nouspiro.space/nou/tenmon.git",
-                    "tag": "20261222",
-                    "commit": "5c47bd1d5994795b85253f803a4e579e530a02c5",
+                    "tag": "",
+                    "commit": "23f0c79edcbcc09bce7f96db50af67e626da78e2",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d]+)$"
