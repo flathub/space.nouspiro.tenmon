@@ -124,7 +124,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/rlancaste/stellarsolver.git",
-                    "commit": "af70eb16030e2b3ad2ba1134d7c7d90944b96c33",
+                    "tag": "2.9",
+                    "commit": "d92681c35c9c45088b82f68637b14072b308932a",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"
